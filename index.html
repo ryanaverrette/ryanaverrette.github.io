@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="Ryan Verrette — Engineering Portfolio">
+    <meta name="description" content="Ryan Verrette’s engineering portfolio. Mechanical design, structural analysis, and flight hardware for rockets, spacecraft, and robotic systems.">
     <title>Ryan Verrette | Engineering Portfolio</title>
-    <link rel="stylesheet" href="styles.css?v=9272dc27">
+    <link rel="stylesheet" href="styles.css?v=b602e8200f">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to portfolio</a>
@@ -15,315 +15,511 @@
         <p>Engineering Portfolio</p>
       </div>
     </header>
-    <div class="layout">
-      <nav class="navigation" aria-label="Portfolio sections">
+    <nav class="navigation" aria-label="Portfolio sections">
+      <button type="button" aria-expanded="false" aria-controls="links" hidden>Portfolio sections</button>
+      <div id="links">
         <a href="#about">About Me</a>
         <a href="#avionics">Spaceshot Avionics</a>
-        <a href="#ground-station">Portable Ground Station</a>
+        <a href="#ground-station">Ground Station</a>
         <a href="#rocket-lab">Rocket Lab</a>
         <a href="#nasa">NASA Goddard</a>
         <a href="#lassi">LASSI</a>
-        <a href="#bretl">Bretl Research Group</a>
-        <a href="#shells">Shell Buckling Analysis</a>
-        <a href="#new-glenn">New Glenn CAD Project</a>
-      </nav>
-      <main id="main">
-        <section class="project" id="about">
-          <header class="section-heading">
-            <h2>About Me</h2>
-          </header>
-          <div class="split about-split">
-            <div class="copy">
-              <p>I am an aerospace engineering student at the University of Illinois Urbana-Champaign with a strong interest in mechanical design, structural analysis, and the development of flight hardware for launch vehicles and spacecraft.</p>
-              <div class="about-details">
-                <div>
-                  <h3>Education</h3>
-                  <ul>
-                    <li><strong>B.S. Aerospace Engineering</strong> — UIUC, May 2027</li>
-                    <li>A.S. Mathematics, A.S.-T Physics, and A.A. Natural Sciences — Gavilan College</li>
-                  </ul>
-                </div>
-                <div>
-                  <h3>Engineering Experience</h3>
-                  <ul>
-                    <li>Incoming Avionics Mechanical Engineering Intern — Impulse Space</li>
-                    <li>Avionics Mechanical Engineering Intern — Rocket Lab</li>
-                    <li>Mechatronics Intern — NASA Goddard</li>
-                    <li>Former Avionics Structures Team Lead — Illinois Space Society</li>
-                  </ul>
-                </div>
+        <a href="#bretl">Bretl Research</a>
+        <a href="#shells">Shell Buckling</a>
+        <a href="#new-glenn">New Glenn</a>
+      </div>
+    </nav>
+    <main id="main">
+      <section class="project" id="about">
+        <header class="section-heading">
+          <h2>About Me</h2>
+        </header>
+        <div class="split about-split">
+          <div class="copy">
+            <p>I am an aerospace engineering student at the University of Illinois Urbana-Champaign with a strong interest in mechanical design, structural analysis, and the development of flight hardware for launch vehicles and spacecraft.</p>
+            <div class="about-details">
+              <div>
+                <h3>Education</h3>
+                <ul>
+                  <li><strong>B.S. Aerospace Engineering</strong> — UIUC, May 2027</li>
+                  <li>A.S. Mathematics, A.S.-T Physics, and A.A. Natural Sciences — Gavilan College</li>
+                </ul>
               </div>
-              <p class="skills"><strong>Technical interests:</strong> Mechanical design, structural analysis, mechanics of materials, spacecraft structures, and hardware testing.</p>
-            </div>
-            <div class="media portrait">
-              <figure class="">
-                <a href="assets/portrait.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Ryan Verrette"><img src="assets/portrait.webp" alt="Ryan Verrette" width="636" height="912" loading="lazy" decoding="async"></a>
-              </figure>
-            </div>
-          </div>
-        </section>
-        <section class="project" id="avionics">
-          <header class="section-heading">
-            <h2>Avionics Bays for Two-Stage High-Power Rockets</h2>
-            <p class="meta">Illinois Space Society · Team Lead, Fall 2025–Summer 2026 · Member, Fall 2024–Summer 2025</p>
-          </header>
-          <div class="split intro-split">
-            <div class="copy">
-              <p>I led the research, design, fabrication, assembly, and testing of avionics bays for the Illinois Space Society's two-stage high-power rockets. These bays house and protect commercial and student-developed flight electronics, while supporting the electrical systems required for recovery.</p>
-              <p>As Avionics Structures Team Lead, I directed 15 members through tight timelines and coordinated both mechanical integration and electrical harnessing. Our work supported a nominal LUNA flight and four other successful rocket launches.</p>
-              <div class="outcome">
-                <strong>30,994 ft · Mach 2.6</strong>
-                <span>Flight of the compact Cassie avionics bay</span>
+              <div>
+                <h3>Engineering Experience</h3>
+                <ul>
+                  <li>Incoming Avionics Mechanical Engineering Intern — Impulse Space</li>
+                  <li>Avionics Mechanical Engineering Intern — Rocket Lab</li>
+                  <li>Mechatronics Intern — NASA Goddard</li>
+                  <li>Former Avionics Structures Team Lead — Illinois Space Society</li>
+                </ul>
               </div>
             </div>
-            <div class="media bay-trio">
+            <p class="skills"><strong>Technical interests</strong> Mechanical design, structural analysis, mechanics of materials, spacecraft structures, and hardware testing.</p>
+          </div>
+          <div class="media portrait">
+            <figure class="">
+              <a href="assets/portrait.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Ryan Verrette"><img src="assets/portrait.webp" alt="Ryan Verrette" width="636" height="912" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="project" id="avionics" aria-labelledby="avionics-title">
+        <header class="section-heading">
+          <h2 id="avionics-title">Avionics Bays for Two-Stage High-Power Rockets</h2>
+          <p class="meta">Illinois Space Society · Team Lead, Fall 2025–Summer 2026 · Member, Fall 2024–Summer 2025</p>
+        </header>
+        <div class="story intro">
+          <div class="copy">
+            <div class="topic">
+              <h3>Problem</h3>
+              <p>We needed shorter bays that could protect commercial and student-developed electronics under launch loads while keeping recovery wiring accessible.</p>
+            </div>
+            <div class="topic">
+              <h3>Solution</h3>
+              <p>As Avionics Structures Team Lead, I led 15 members through research, design, fabrication, assembly, and testing. I guided four bay layouts in Siemens NX and coordinated mechanical integration and electrical harnessing. Our work supported a nominal LUNA flight and four other successful launches.</p>
+            </div>
+            <div class="outcome">
+              <strong>30,994 ft at Mach 2.6</strong>
+              <span>Cassie flew with the most compact avionics bay in our program’s history.</span>
+            </div>
+            <div class="skills">
+              <h3>Skills</h3>
+              <p>Siemens NX, mechanical packaging, structural FEA, fabrication, wire harnessing, soldering, and integration testing</p>
+            </div>
+          </div>
+          <div class="visual">
+            <div class="bays">
               <figure class="">
-                <a href="assets/luna-bays.webp" target="_blank" rel="noopener" aria-label="Open full-size image: LUNA Avionics Bays (Fall 2025)"><img src="assets/luna-bays.webp" alt="LUNA Avionics Bays (Fall 2025)" width="615" height="1215" loading="lazy" decoding="async"></a>
+                <a href="assets/luna-bays.webp" target="_blank" rel="noopener" aria-label="Enlarge image — LUNA Avionics Bays (Fall 2025)"><img src="assets/luna-bays.webp" alt="LUNA Avionics Bays (Fall 2025)" width="615" height="1215" loading="lazy" decoding="async"></a>
               </figure>
               <figure class="">
-                <a href="assets/cassie-bay.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Cassie Avionics Bay (Spring 2026)"><img src="assets/cassie-bay.webp" alt="Cassie Avionics Bay (Spring 2026)" width="324" height="1215" loading="lazy" decoding="async"></a>
+                <a href="assets/cassie-bay.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Cassie Avionics Bay (Spring 2026)"><img src="assets/cassie-bay.webp" alt="Cassie Avionics Bay (Spring 2026)" width="324" height="1215" loading="lazy" decoding="async"></a>
               </figure>
               <figure class="">
-                <a href="assets/cassiopeia-bays.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Cassiopeia Avionics Bays (Summer 2026)"><img src="assets/cassiopeia-bays.webp" alt="Cassiopeia Avionics Bays (Summer 2026)" width="531" height="1215" loading="lazy" decoding="async"></a>
+                <a href="assets/cassiopeia-bays.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Cassiopeia Avionics Bays (Summer 2026)"><img src="assets/cassiopeia-bays.webp" alt="Cassiopeia Avionics Bays (Summer 2026)" width="531" height="1215" loading="lazy" decoding="async"></a>
               </figure>
             </div>
           </div>
-          <div class="subsection">
-            <h3>CAD and packaging optimization</h3>
-            <p>I guided the mechanical layout and CAD of four avionics bays in Siemens NX, prioritizing compact packaging, structural robustness, and accessible wiring. On LUNA, relocating the batteries to the backs of the altimeter mounts eliminated a dedicated battery stack. Cassie replaced a central threaded rod with three rods that transitioned into a single nose-cone attachment, creating the most compact bay in the program’s history.</p>
-            <p>The Cassie bay was 50% lighter and 45% shorter than previous designs. It successfully deployed all recovery charges without damage to the electronics and later flew on the Cassiopeia sustainer. The Cassiopeia booster bay was fully enclosed within the coupler to support accurate barometer readings.</p>
-            <div class="media cad-trio">
-              <figure class="">
-                <a href="assets/luna-cad.webp" target="_blank" rel="noopener" aria-label="Open full-size image: LUNA avionics bay CAD"><img src="assets/luna-cad.webp" alt="LUNA avionics bay CAD" width="549" height="666" loading="lazy" decoding="async"></a>
-              </figure>
-              <figure class="">
-                <a href="assets/cassie-annotated-cad.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Annotated Cassie avionics bay CAD"><img src="assets/cassie-annotated-cad.webp" alt="Annotated Cassie avionics bay CAD" width="795" height="1101" loading="lazy" decoding="async"></a>
-              </figure>
-              <figure class="">
-                <a href="assets/space-optimization.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Comparison of avionics bay packaging across rocket generations"><img src="assets/space-optimization.webp" alt="Comparison of avionics bay packaging across rocket generations" width="1230" height="1215" loading="lazy" decoding="async"></a>
-              </figure>
+        </div>
+        <div class="story reverse cassie">
+          <div class="copy">
+            <h3>Making room for the electronics</h3>
+            <p>On <strong>LUNA</strong>, we eliminated a dedicated battery stack by mounting batteries behind the altimeters.</p>
+            <p>For <strong>Cassie</strong>, we replaced the central threaded rod with three rods around the perimeter. A transition bulkhead joined them at a single nose-cone attachment, freeing the center for electronics.</p>
+            <figure class="luna">
+              <a href="assets/luna-cad.webp" target="_blank" rel="noopener" aria-label="Enlarge image — LUNA avionics bay CAD"><img src="assets/luna-cad.webp" alt="LUNA avionics bay CAD" width="549" height="666" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/cassie-annotated-cad.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Annotated Cassie avionics bay CAD"><img src="assets/cassie-annotated-cad.webp" alt="Annotated Cassie avionics bay CAD" width="795" height="1101" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+        <div class="story comparison">
+          <div class="copy">
+            <h3>A shorter, lighter bay</h3>
+            <p>Cassie deployed all recovery charges without damaging the electronics. We reused its bay on the Cassiopeia sustainer and enclosed the booster bay inside the coupler for accurate barometer readings.</p>
+            <div class="outcome">
+              <strong>50% lighter and 45% shorter</strong>
+              <span>Cassie’s avionics bay compared with our earlier designs.</span>
+            </div>
+            <figure class="">
+              <a href="assets/avionics-vehicle-diagrams.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Avionics bay locations in the rocket"><img src="assets/avionics-vehicle-diagrams.webp" alt="Avionics bay locations in the rocket" width="831" height="354" loading="lazy" decoding="async"></a>
+              <figcaption>Avionics bay locations in the sustainer and booster.</figcaption>
+            </figure>
+          </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/space-optimization.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Comparison of avionics bay packaging across rocket generations"><img src="assets/space-optimization.webp" alt="Comparison of avionics bay packaging across rocket generations" width="1230" height="1215" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+        <div class="story reverse structure">
+          <div class="copy">
+            <h3>How the bay carries load</h3>
+            <p>We CNC-machined 1/8-inch fiberglass bulkheads for their high strength-to-weight ratio and RF transparency. Threaded rods hold the bulkheads in compression and constrain rotation.</p>
+            <p>L-brackets retain the bays in the airframe, and the sustainer bay threads into the nose-cone tip. A rear U-bolt or eye-bolt connects each bay to the recovery system.</p>
+            <p>We used 3D-printed ABS electronics mounts. I selected fasteners, heat-set inserts, lock nuts, and threadlocker to suit each connection.</p>
+          </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/mechanical-components.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Cassiopeia booster and avionics bay structural components"><img src="assets/mechanical-components.webp" alt="Cassiopeia booster and avionics bay structural components" width="837" height="1152" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+        <div class="story wiring">
+          <div class="copy">
+            <h3>Wiring and harnessing</h3>
+            <p>I oversaw wiring diagrams and harness assembly, soldered connector joints, and checked altimeter connections. We protected wires with Kapton tape and cable ties during assembly.</p>
+            <figure class="">
+              <a href="assets/avionics-hardware.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Assembled avionics hardware"><img src="assets/avionics-hardware.webp" alt="Assembled avionics hardware" width="813" height="618" loading="lazy" decoding="async"></a>
+              <figcaption>An assembled bay with the harness routed around the electronics.</figcaption>
+            </figure>
+          </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/wiring-and-harnessing.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Wiring diagram and flight avionics harnessing"><img src="assets/wiring-and-harnessing.webp" alt="Wiring diagram and flight avionics harnessing" width="1173" height="1182" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+        <div class="story reverse recovery">
+          <div class="copy">
+            <h3>Recovery integration and testing</h3>
+            <p>I led the integration of recovery charges into the bay, shortening the rocket and freeing space for parachutes. A waterjet-cut flange retained the aluminum charge housings.</p>
+            <p>I ran static structural finite element analyses on the retention brackets and bulkheads. Before flight, I tested the altimeters and checked charge deployment with the full system assembled.</p>
+          </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/recovery-assemblies.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Recovery charge integration assemblies"><img src="assets/recovery-assemblies.webp" alt="Recovery charge integration assemblies" width="870" height="1149" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+        <div class="pair tests">
+          <figure class="">
+            <a href="assets/transition-bulkhead.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Transition bulkhead structural FEA"><img src="assets/transition-bulkhead.webp" alt="Transition bulkhead structural FEA" width="588" height="447" loading="lazy" decoding="async"></a>
+          </figure>
+          <figure class="">
+            <a href="assets/ejection-testing.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Ejection testing"><img src="assets/ejection-testing.webp" alt="Ejection testing" width="573" height="447" loading="lazy" decoding="async"></a>
+          </figure>
+        </div>
+      </section>
+      <section class="project" id="ground-station" aria-labelledby="ground-station-title">
+        <header class="section-heading">
+          <h2 id="ground-station-title">Portable Ground Station</h2>
+        </header>
+        <div class="story photo">
+          <div class="copy">
+            <div class="topic">
+              <h3>Problem</h3>
+              <p>Running ground station software across multiple devices slowed setup and made monitoring difficult.</p>
+            </div>
+            <div class="topic">
+              <h3>Solution</h3>
+              <p>I designed a portable station that brought a mini-PC, power distribution unit, router, battery, two monitors, and a keyboard into one case. I mounted laser-cut acrylic panels to 20 × 20 mm extrusions and designed custom 3D-printed enclosures to secure the components.</p>
+            </div>
+            <div class="outcome">
+              <strong>Two launches</strong>
+              <span>The ground station operated successfully at both.</span>
+            </div>
+            <div class="skills">
+              <h3>Skills</h3>
+              <p>Mechanical packaging, laser cutting, 3D printing, and systems integration</p>
             </div>
           </div>
-          <div class="split reverse">
-            <div class="copy">
-              <h3>Mechanical architecture</h3>
-              <p>The bays use CNC-machined, load-bearing 1/8-inch fiberglass bulkheads for their high strength-to-weight ratio and RF transmissivity, with 3D-printed ABS electronics mounts.</p>
-              <p>Threaded rods hold the bulkheads in compression and constrain rotation. L-brackets retain the bay within the airframe, while the sustainer attaches to the nose-cone tip. Rear U-bolts and eye-bolts provide recovery-system connections. I selected appropriate fasteners, heat-set inserts, lock nuts, and threadlocker for assembly.</p>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/ground-station.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Assembled portable ground station and internal component layout"><img src="assets/ground-station.webp" alt="Assembled portable ground station and internal component layout" width="1023" height="1215" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="project" id="rocket-lab" aria-labelledby="rocket-lab-title">
+        <header class="section-heading">
+          <h2 id="rocket-lab-title">Rocket Lab</h2>
+          <p class="meta">Avionics Mechanical Engineering Intern · Long Beach, CA</p>
+        </header>
+        <div class="story reverse photo">
+          <div class="copy">
+            <div class="topic">
+              <h3>Problem</h3>
+              <p>Neutron’s avionics needed to withstand launch loads and thermal conditions and undergo qualification testing.</p>
             </div>
-            <div class="media architecture">
-              <figure class="">
-                <a href="assets/mechanical-components.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Cassiopeia booster and avionics bay structural components"><img src="assets/mechanical-components.webp" alt="Cassiopeia booster and avionics bay structural components" width="837" height="1152" loading="lazy" decoding="async"></a>
-              </figure>
-              <div class="media media-stack">
-                <figure class="">
-                  <a href="assets/avionics-hardware.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Assembled avionics hardware"><img src="assets/avionics-hardware.webp" alt="Assembled avionics hardware" width="813" height="618" loading="lazy" decoding="async"></a>
-                </figure>
-                <figure class="">
-                  <a href="assets/avionics-vehicle-diagrams.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Avionics bay locations in the rocket"><img src="assets/avionics-vehicle-diagrams.webp" alt="Avionics bay locations in the rocket" width="831" height="354" loading="lazy" decoding="async"></a>
-                </figure>
-              </div>
+            <div class="topic">
+              <h3>Solution</h3>
+              <p>I designed avionics enclosures, test fixtures, and secondary structures for the launch vehicle. I performed static structural, modal, and thermal analyses and supported qualification testing of flight-critical avionics hardware.</p>
+            </div>
+            <div class="skills">
+              <h3>Skills</h3>
+              <p>Siemens NX, Ansys Mechanical, geometric dimensioning and tolerancing (GD&amp;T), and mechanical packaging</p>
+            </div>
+            <p class="note">Images of technical work are omitted for proprietary reasons.</p>
+          </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/rocket-lab.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Neutron Archimedes Engine Display, Summer 2026"><img src="assets/rocket-lab.webp" alt="Neutron Archimedes Engine Display, Summer 2026" width="969" height="1158" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="project" id="nasa" aria-labelledby="nasa-title">
+        <header class="section-heading">
+          <h2 id="nasa-title">NASA Goddard Space Flight Center</h2>
+          <p class="meta">Mechatronics Intern · Greenbelt, MD</p>
+        </header>
+        <div class="story photo">
+          <div class="copy">
+            <div class="topic">
+              <h3>Problem</h3>
+              <p>Several rover components had broken during operation, and there was little analysis to validate the mounting plates and differential linkage. Sensor delays and slow actuators limited the rover’s response.</p>
+            </div>
+            <div class="topic">
+              <h3>Solution</h3>
+              <p>I redesigned load-bearing hardware on the modular testbed and updated its controller, power electronics, and actuator communications.</p>
+            </div>
+            <div class="outcome">
+              <strong>30% lower mass · 80% higher margin of safety</strong>
+              <span>Results for selected redesigned rover components.</span>
             </div>
           </div>
-          <div class="split compact">
-            <div class="copy">
-              <h3>Electrical integration</h3>
-              <p>I guided the development of wiring diagrams, soldered connector joints, and oversaw the harnessing of wires to altimeters and other electronics. Careful routing, secure terminal connections, Kapton tape, and cable ties helped prevent wire damage during assembly.</p>
-            </div>
-            <div class="media contained">
-              <figure class="">
-                <a href="assets/wiring-and-harnessing.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Wiring diagram and flight avionics harnessing"><img src="assets/wiring-and-harnessing.webp" alt="Wiring diagram and flight avionics harnessing" width="1173" height="1182" loading="lazy" decoding="async"></a>
-              </figure>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/goddard-rover.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Rover designed and integrated at NASA Goddard’s Mechatronics Branch"><img src="assets/goddard-rover.webp" alt="Rover designed and integrated at NASA Goddard’s Mechatronics Branch" width="912" height="1215" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+        <div class="story reverse detail">
+          <div class="copy">
+            <h3>Mechanical design and analysis</h3>
+            <p>I redesigned the aluminum rocker-arm mounts, differential linkage connections, and 3D-printed actuator mounts in SolidWorks. I traced the load paths with hand calculations and used finite element analysis to check the new designs.</p>
+            <p>I created drawings with GD&amp;T and worked with technicians to machine the aluminum parts.</p>
+            <div class="skills">
+              <h3>Skills</h3>
+              <p>Mechanical design, load path analysis, SolidWorks, SolidWorks FEA, GD&amp;T, and design for manufacturing and assembly (DFM/DFA)</p>
             </div>
           </div>
-          <div class="split reverse">
-            <div class="copy">
-              <h3>Recovery integration, analysis, and testing</h3>
-              <p>I spearheaded integrating recovery charges into the bay to reduce overall rocket length and free up space for parachute packing. Aluminum charge housings were retained in a waterjet-cut flange.</p>
-              <p>I performed static structural FEA of flight-critical retention brackets and bulkheads, and conducted altimeter and full-stack testing to validate charge deployment and flight integration.</p>
-            </div>
-            <div class="media architecture verification">
-              <figure class="">
-                <a href="assets/recovery-assemblies.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Recovery charge integration assemblies"><img src="assets/recovery-assemblies.webp" alt="Recovery charge integration assemblies" width="870" height="1149" loading="lazy" decoding="async"></a>
-              </figure>
-              <div class="media media-stack">
-                <figure class="">
-                  <a href="assets/transition-bulkhead.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Transition bulkhead structural FEA"><img src="assets/transition-bulkhead.webp" alt="Transition bulkhead structural FEA" width="588" height="447" loading="lazy" decoding="async"></a>
-                </figure>
-                <figure class="">
-                  <a href="assets/ejection-testing.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Ejection testing"><img src="assets/ejection-testing.webp" alt="Ejection testing" width="573" height="447" loading="lazy" decoding="async"></a>
-                </figure>
-              </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/goddard-mechanical.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Static structural FEA on a mounting plate and manufactured aluminum parts after redesign"><img src="assets/goddard-mechanical.webp" alt="Static structural FEA on a mounting plate and manufactured aluminum parts after redesign" width="753" height="1215" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+        <div class="story detail">
+          <div class="copy">
+            <h3>Electrical integration and controls</h3>
+            <p>To address sensor latency on the Raspberry Pi 4, I moved the IMU, GPS, LiDAR, and camera to a Raspberry Pi 5. I integrated planetary gear actuators over EtherCAT to reduce communication delays.</p>
+            <p>The original buck converter couldn’t accommodate the range of voltages we needed. I programmed a four-switch buck-boost converter with zero-voltage switching to widen the input range and improve efficiency.</p>
+            <div class="skills">
+              <h3>Skills</h3>
+              <p>Linux, Python, I2C, EtherCAT, BLE, UART, power electronics, embedded systems, debugging, testing, soldering, and EMI prevention</p>
             </div>
           </div>
-        </section>
-        <section class="project" id="ground-station">
-          <header class="section-heading">
-            <h2>Portable Ground Station</h2>
-          </header>
-          <div class="split ">
-            <div class="copy">
-              <p>Deploying ground station software across several devices took time and made it difficult to monitor during launches. I designed a portable ground station that consolidated the distributed setup into one system.</p>
-              <p>The case houses a mini-PC, power distribution unit, internet router, battery, two monitors, and a keyboard. Laser-cut acrylic panels mount to 20 × 20 mm extrusions, with custom 3D-printed enclosures securing the components.</p>
-              <p class="result"><strong>Result:</strong> Successfully used at two launches.</p>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/goddard-electrical.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Raspberry Pi 5 running multiple sensors and zero-voltage switching waveforms"><img src="assets/goddard-electrical.webp" alt="Raspberry Pi 5 running multiple sensors and zero-voltage switching waveforms" width="768" height="1155" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="project" id="lassi" aria-labelledby="lassi-title">
+        <header class="section-heading">
+          <h2 id="lassi-title">Laboratory for Advanced Space Systems at Illinois</h2>
+        </header>
+        <div class="story reverse wide-art">
+          <div class="copy">
+            <div class="topic">
+              <h3>Problem</h3>
+              <p>Our 12U CubeSat needed to accommodate both electric and chemical propulsion alongside the spacecraft electronics and deployable solar arrays.</p>
             </div>
-            <div class="media single ground">
-              <figure class="">
-                <a href="assets/ground-station.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Assembled portable ground station and internal component layout"><img src="assets/ground-station.webp" alt="Assembled portable ground station and internal component layout" width="1023" height="1215" loading="lazy" decoding="async"></a>
-              </figure>
+            <div class="topic">
+              <h3>Solution</h3>
+              <p>I developed the early-stage CAD in Siemens NX, modeling the combined electrospray and chemical thruster, primary chassis, electronics mounts, and dual-deploy solar panels. I estimated component volumes, prepared mass budgets, selected components, and defined structural requirements for the SRR, SDR, PDR, and CDR.</p>
+            </div>
+            <div class="skills">
+              <h3>Skills</h3>
+              <p>Siemens NX, spacecraft structures, component selection, volume sizing, mass budgeting, and requirements development</p>
             </div>
           </div>
-        </section>
-        <section class="project" id="rocket-lab">
-          <header class="section-heading">
-            <h2>Avionics Mechanical Engineering Intern at Rocket Lab</h2>
-          </header>
-          <div class="split reverse">
-            <div class="copy">
-              <p>I designed and analyzed avionics enclosures, test fixtures, and secondary structures for the Neutron launch vehicle in Long Beach, California.</p>
-              <ul>
-                <li>Conducted static structural, modal, and thermal analyses.</li>
-                <li>Supported qualification testing of flight-critical avionics hardware.</li>
-              </ul>
-              <p class="skills"><strong>Skills:</strong> Siemens NX, Ansys Mechanical, GD&amp;T, mechanical packaging</p>
-              <p class="note">Images of technical work are omitted for proprietary reasons.</p>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/lassi-cad.webp" target="_blank" rel="noopener" aria-label="Enlarge image — 12U multimode propulsion CubeSat CAD and component layouts"><img src="assets/lassi-cad.webp" alt="12U multimode propulsion CubeSat CAD and component layouts" width="1164" height="1026" loading="lazy" decoding="async"></a>
+              <figcaption>CubeSat configuration, thruster, and electronics mounting layout.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="project" id="bretl" aria-labelledby="bretl-title">
+        <header class="section-heading">
+          <h2 id="bretl-title">Fixed-Wing UAV — Bretl Research Group</h2>
+        </header>
+        <div class="story aircraft">
+          <div class="copy">
+            <div class="topic">
+              <h3>Problem</h3>
+              <p>A control systems course needed a fixed-wing UAV testbed with a lightweight, easy-to-manufacture wing.</p>
             </div>
-            <div class="media single rocketlab">
-              <figure class="">
-                <a href="assets/rocket-lab.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Neutron Archimedes Engine Display, Summer 2026"><img src="assets/rocket-lab.webp" alt="Neutron Archimedes Engine Display, Summer 2026" width="969" height="1158" loading="lazy" decoding="async"></a>
-              </figure>
+            <div class="topic">
+              <h3>Solution</h3>
+              <p>I led mechanical design and prototyping, modeled the wings, fuselage, and control surfaces, and studied how component placement affected the center of gravity. I built a working wing prototype from aluminum wire and Monokote using a 3D-printed mold.</p>
+            </div>
+            <div class="skills">
+              <h3>Skills</h3>
+              <p>Aircraft layout, CAD, flight mechanics, prototyping, and lightweight fabrication</p>
             </div>
           </div>
-        </section>
-        <section class="project" id="nasa">
-          <header class="section-heading">
-            <h2>Mechatronics Intern at NASA Goddard Space Flight Center</h2>
-          </header>
-          <div class="split ">
-            <div class="copy">
-              <p>At NASA Goddard Space Flight Center in Greenbelt, Maryland, I improved the mechanical and electrical subsystems of a modular rover testbed. The existing rover had structurally inefficient or damaged components, sensor communication latency, and slow, unresponsive actuators. Several structural components had also received little prior analytical validation.</p>
-              <div class="outcome">
-                <strong>30% lower mass · 80% higher margin of safety</strong>
-                <span>Improvement on selected redesigned components</span>
-              </div>
-            </div>
-            <div class="media single rover">
-              <figure class="">
-                <a href="assets/goddard-rover.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Rover designed and integrated at NASA Goddard’s Mechatronics Branch"><img src="assets/goddard-rover.webp" alt="Rover designed and integrated at NASA Goddard’s Mechatronics Branch" width="912" height="1215" loading="lazy" decoding="async"></a>
-              </figure>
-            </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/bretl-cad.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Fixed-wing UAV CAD for prototyping reference"><img src="assets/bretl-cad.webp" alt="Fixed-wing UAV CAD for prototyping reference" width="738" height="495" loading="lazy" decoding="async"></a>
+            </figure>
+            <figure class="">
+              <a href="assets/bretl-wing.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Manufactured wing created with a 3D-printed mold"><img src="assets/bretl-wing.webp" alt="Manufactured wing created with a 3D-printed mold" width="1002" height="525" loading="lazy" decoding="async"></a>
+            </figure>
           </div>
-          <div class="split reverse">
-            <div class="copy">
-              <h3>Mechanical design and analysis</h3>
-              <p>I redesigned aluminum rocker-arm mounts, differential linkage connections, and 3D-printed actuator mounts in SolidWorks. I traced load paths with hand calculations and validated the designs with FEA, then worked with technicians to machine components using engineering drawings with GD&amp;T.</p>
-              <p class="skills"><strong>Skills:</strong> Mechanical design, load paths, SolidWorks, SolidWorks FEA, GD&amp;T, DFM, DFA</p>
-            </div>
-            <div class="media single nasa-detail">
-              <figure class="">
-                <a href="assets/goddard-mechanical.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Static structural FEA on a mounting plate and manufactured aluminum parts after redesign"><img src="assets/goddard-mechanical.webp" alt="Static structural FEA on a mounting plate and manufactured aluminum parts after redesign" width="753" height="1215" loading="lazy" decoding="async"></a>
-              </figure>
-            </div>
+        </div>
+      </section>
+      <section class="project" id="shells" aria-labelledby="shells-title">
+        <header class="section-heading">
+          <h2 id="shells-title">Cylindrical Shell Buckling Analysis</h2>
+          <p class="meta">AE 498 · Space Structures · Fall 2026</p>
+        </header>
+        <div class="pair explain">
+          <div class="topic">
+            <h3>Problem</h3>
+            <p>How much do small geometric imperfections change the axial load a thin-walled launch vehicle tank or downcomer can carry before buckling?</p>
           </div>
-          <div class="split ">
-            <div class="copy">
-              <h3>Electrical integration and controls</h3>
-              <p>I migrated the existing IMU, GPS, LiDAR, and camera architecture to a Raspberry Pi 5 to address latency. I also programmed a four-switch buck-boost converter with zero-voltage switching for a wider input-voltage range and improved conversion efficiency, and integrated planetary gear actuators over EtherCAT to reduce communication latency.</p>
-              <p class="skills"><strong>Skills:</strong> Linux, Python, I2C, EtherCAT, BLE, UART, power electronics, embedded systems, debugging, testing, soldering, EMI prevention</p>
-            </div>
-            <div class="media single nasa-detail">
-              <figure class="">
-                <a href="assets/goddard-electrical.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Raspberry Pi 5 running multiple sensors and zero-voltage switching waveforms"><img src="assets/goddard-electrical.webp" alt="Raspberry Pi 5 running multiple sensors and zero-voltage switching waveforms" width="768" height="1155" loading="lazy" decoding="async"></a>
-              </figure>
-            </div>
+          <div class="topic">
+            <h3>Solution</h3>
+            <p>I compared ideal and imperfect shells using linear eigenvalue buckling analyses in Abaqus. I checked mesh convergence, varied boundary conditions, and compared predictions with analytical solutions.</p>
           </div>
-        </section>
-        <section class="project" id="lassi">
-          <header class="section-heading">
-            <h2>Laboratory for Advanced Space Systems at Illinois</h2>
-          </header>
-          <div class="split ">
-            <div class="copy">
-              <p>I developed the early-stage Siemens NX CAD for a 12U CubeSat using both electric and chemical propulsion.</p>
-              <p>My work included the electrospray and chemical propulsion thruster, primary chassis, electronic mounting interfaces, and dual-deploy solar panels. I defined structural requirements in preparation for the SRR, SDR, PDR, and CDR, and performed volume sizing, mass budgeting, and component selection.</p>
-            </div>
-            <div class="media single lassi">
-              <figure class="">
-                <a href="assets/lassi-cad.webp" target="_blank" rel="noopener" aria-label="Open full-size image: 12U multimode propulsion CubeSat CAD and component layouts"><img src="assets/lassi-cad.webp" alt="12U multimode propulsion CubeSat CAD and component layouts" width="1164" height="1026" loading="lazy" decoding="async"></a>
-              </figure>
-            </div>
-          </div>
-        </section>
-        <section class="project" id="bretl">
-          <header class="section-heading">
-            <h2>Fixed-Wing UAV — Bretl Research Group</h2>
-          </header>
-          <div class="split reverse">
-            <div class="copy">
-              <p>I directed the mechanical design and prototyping of a fixed-wing UAV testbed for use in a control systems course.</p>
-              <p>I modeled the wings, fuselage, and control surfaces, researched flight mechanics to optimize the center of gravity and component placement, and constructed a working wing prototype with aluminum wire and Monokote, prioritizing manufacturability and weight.</p>
-            </div>
-            <div class="media media-stack bretl">
-              <figure class="">
-                <a href="assets/bretl-cad.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Fixed-wing UAV CAD for prototyping reference"><img src="assets/bretl-cad.webp" alt="Fixed-wing UAV CAD for prototyping reference" width="738" height="495" loading="lazy" decoding="async"></a>
-              </figure>
-              <figure class="">
-                <a href="assets/bretl-wing.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Manufactured wing created with a 3D-printed mold"><img src="assets/bretl-wing.webp" alt="Manufactured wing created with a 3D-printed mold" width="1002" height="525" loading="lazy" decoding="async"></a>
-              </figure>
-            </div>
-          </div>
-        </section>
-        <section class="project" id="shells">
-          <header class="section-heading">
-            <h2>Cylindrical Shell Buckling Analysis</h2>
-            <p class="meta">AE 498: Space Structures · Fall 2026</p>
-          </header>
-          <p>I investigated buckling behavior in thin-walled cylindrical shells representative of launch vehicle tanks and downcomers. Using Abaqus, I performed linear eigenvalue buckling analyses, mesh convergence and boundary-condition studies, and comparisons with analytical solutions. I also investigated sensitivity to initial geometric imperfections.</p>
-          <div class="shell-results">
+        </div>
+        <div class="pair modes">
+          <div>
             <div class="outcome">
               <strong>Within 0.2%</strong>
-              <span>Difference between ideal tank predictions and the analytical solution</span>
+              <span>The predicted buckling load for the ideal tank agreed with the analytical solution.</span>
             </div>
+            <figure class="">
+              <a href="assets/shell-perfect.webp" target="_blank" rel="noopener" aria-label="Enlarge image — First buckling mode of a geometrically perfect shell"><img src="assets/shell-perfect.webp" alt="First buckling mode of a geometrically perfect shell" width="777" height="531" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+          <div>
             <div class="outcome">
-              <strong>72.4% reduction</strong>
-              <span>Predicted axial buckling load decreased from 12.19 MN to 3.37 MN with initial imperfections</span>
-            </div>
-          </div>
-          <div class="media shell-pair">
-            <figure class="">
-              <a href="assets/shell-perfect.webp" target="_blank" rel="noopener" aria-label="Open full-size image: First buckling mode of a geometrically perfect shell"><img src="assets/shell-perfect.webp" alt="First buckling mode of a geometrically perfect shell" width="777" height="531" loading="lazy" decoding="async"></a>
-            </figure>
-            <figure class="">
-              <a href="assets/shell-imperfect.webp" target="_blank" rel="noopener" aria-label="Open full-size image: First buckling mode of a geometrically imperfect shell"><img src="assets/shell-imperfect.webp" alt="First buckling mode of a geometrically imperfect shell" width="777" height="540" loading="lazy" decoding="async"></a>
-            </figure>
-          </div>
-          <p class="skills"><strong>Skills:</strong> Abaqus, shell elements, structural stability, eigenvalue buckling, analytical modeling</p>
-        </section>
-        <section class="project" id="new-glenn">
-          <header class="section-heading">
-            <h2>Blue Origin’s New Glenn CAD Project</h2>
-          </header>
-          <p>I created a 1:1 scale model of Blue Origin’s New Glenn rocket in Siemens NX, modeling the first and second stages, landing gear, BE-3U and BE-4 engines, and payload.</p>
-          <div class="media new-glenn">
-            <figure class="">
-              <a href="assets/new-glenn-full.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Full-scale New Glenn CAD model"><img src="assets/new-glenn-full.webp" alt="Full-scale New Glenn CAD model" width="417" height="792" loading="lazy" decoding="async"></a>
-            </figure>
-            <div class="media media-stack">
-              <figure class="">
-                <a href="assets/new-glenn-upper.webp" target="_blank" rel="noopener" aria-label="Open full-size image: New Glenn upper stage detail"><img src="assets/new-glenn-upper.webp" alt="New Glenn upper stage detail" width="732" height="384" loading="lazy" decoding="async"></a>
-              </figure>
-              <figure class="">
-                <a href="assets/new-glenn-lower.webp" target="_blank" rel="noopener" aria-label="Open full-size image: New Glenn lower stage detail"><img src="assets/new-glenn-lower.webp" alt="New Glenn lower stage detail" width="732" height="384" loading="lazy" decoding="async"></a>
-              </figure>
+              <strong>72.4% lower buckling load</strong>
+              <span>Initial imperfections reduced the predicted load from 12.19 MN to 3.37 MN.</span>
             </div>
             <figure class="">
-              <a href="assets/new-glenn-engines.webp" target="_blank" rel="noopener" aria-label="Open full-size image: New Glenn engine array"><img src="assets/new-glenn-engines.webp" alt="New Glenn engine array" width="417" height="795" loading="lazy" decoding="async"></a>
-            </figure>
-            <figure class="">
-              <a href="assets/new-glenn-engine.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Detailed New Glenn engine CAD"><img src="assets/new-glenn-engine.webp" alt="Detailed New Glenn engine CAD" width="471" height="771" loading="lazy" decoding="async"></a>
+              <a href="assets/shell-imperfect.webp" target="_blank" rel="noopener" aria-label="Enlarge image — First buckling mode of a geometrically imperfect shell"><img src="assets/shell-imperfect.webp" alt="First buckling mode of a geometrically imperfect shell" width="777" height="540" loading="lazy" decoding="async"></a>
             </figure>
           </div>
-        </section>
-      </main>
-    </div>
+        </div>
+        <div class="skills">
+          <h3>Skills</h3>
+          <p>Abaqus, shell elements, structural stability, eigenvalue buckling, and analytical modeling</p>
+        </div>
+      </section>
+      <section class="project" id="new-glenn" aria-labelledby="new-glenn-title">
+        <header class="section-heading">
+          <h2 id="new-glenn-title">Blue Origin’s New Glenn CAD Project</h2>
+        </header>
+        <div class="story reverse vehicle">
+          <div class="copy">
+            <div class="topic">
+              <h3>Problem</h3>
+              <p>How could I model New Glenn at full scale down to the individual engines?</p>
+            </div>
+            <div class="topic">
+              <h3>Solution</h3>
+              <p>I built a 1:1 assembly in Siemens NX, including both stages, landing gear, payload, and BE-3U and BE-4 engines.</p>
+            </div>
+            <div class="skills">
+              <h3>Skills</h3>
+              <p>Siemens NX, 3D part modeling, and assembly modeling</p>
+            </div>
+            <figure class="">
+              <a href="assets/new-glenn-upper.webp" target="_blank" rel="noopener" aria-label="Enlarge image — New Glenn upper stage detail"><img src="assets/new-glenn-upper.webp" alt="New Glenn upper stage detail" width="732" height="384" loading="lazy" decoding="async"></a>
+              <figcaption>Upper stage detail.</figcaption>
+            </figure>
+          </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/new-glenn-full.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Full-scale New Glenn CAD model"><img src="assets/new-glenn-full.webp" alt="Full-scale New Glenn CAD model" width="417" height="792" loading="lazy" decoding="async"></a>
+              <figcaption>Full vehicle assembly.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="propulsion">
+          <div>
+            <h3>First stage and engine details</h3>
+            <figure class="">
+              <a href="assets/new-glenn-lower.webp" target="_blank" rel="noopener" aria-label="Enlarge image — New Glenn lower stage detail"><img src="assets/new-glenn-lower.webp" alt="New Glenn lower stage detail" width="732" height="384" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+          <figure class="">
+            <a href="assets/new-glenn-engines.webp" target="_blank" rel="noopener" aria-label="Enlarge image — New Glenn engine array"><img src="assets/new-glenn-engines.webp" alt="New Glenn engine array" width="417" height="795" loading="lazy" decoding="async"></a>
+            <figcaption>Engine arrangement.</figcaption>
+          </figure>
+          <figure class="">
+            <a href="assets/new-glenn-engine.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Detailed New Glenn engine CAD"><img src="assets/new-glenn-engine.webp" alt="Detailed New Glenn engine CAD" width="471" height="771" loading="lazy" decoding="async"></a>
+            <figcaption>Individual engine model.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <dialog id="viewer" aria-label="Enlarged image">
+      <div class="toolbar">
+        <button type="button" id="zoom">Zoom in</button>
+        <a id="original" target="_blank" rel="noopener">Open original</a>
+        <button type="button" id="close-viewer" autofocus>Close</button>
+      </div>
+      <div class="canvas" tabindex="0" aria-label="Image preview"></div>
+    </dialog>
+    <script>
+  const nav = document.querySelector('.navigation');
+  const menu = nav.querySelector('button');
+  const links = document.getElementById('links');
+  menu.hidden = false;
+  nav.classList.add('ready');
+  const collapse = () => menu.setAttribute('aria-expanded', 'false');
+  menu.addEventListener('click', () => {
+    menu.setAttribute('aria-expanded', String(menu.getAttribute('aria-expanded') !== 'true'));
+  });
+  links.addEventListener('click', collapse);
+  nav.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      collapse();
+      menu.focus();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (!nav.contains(event.target)) collapse();
+  });
+  nav.addEventListener('focusout', event => {
+    if (event.relatedTarget && !nav.contains(event.relatedTarget)) collapse();
+  });
+
+  const viewer = document.getElementById('viewer');
+  const canvas = viewer.querySelector('.canvas');
+  const zoom = document.getElementById('zoom');
+  const image = new Image();
+  canvas.append(image);
+  function fit() {
+    image.style.width = '';
+    image.classList.remove('zoomed');
+    zoom.textContent = 'Zoom in';
+    canvas.scrollTo(0, 0);
+  }
+  function toggleZoom(event) {
+    if (image.classList.contains('zoomed')) return fit();
+    const rect = image.getBoundingClientRect();
+    const x = event.target === image ? (event.clientX - rect.left) / rect.width : 0.5;
+    const y = event.target === image ? (event.clientY - rect.top) / rect.height : 0.5;
+    image.style.width = Math.max(rect.width * 2, image.naturalWidth * 1.4) + 'px';
+    image.classList.add('zoomed');
+    zoom.textContent = 'Fit image';
+    canvas.scrollTo(image.offsetWidth * x - canvas.clientWidth / 2,
+                    image.offsetHeight * y - canvas.clientHeight / 2);
+  }
+  if (typeof viewer.showModal === 'function') {
+    document.querySelectorAll('figure a').forEach(link => {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        image.src = link.href;
+        image.alt = link.querySelector('img').alt;
+        document.getElementById('original').href = link.href;
+        viewer.showModal();
+        fit();
+      });
+    });
+    zoom.addEventListener('click', toggleZoom);
+    image.addEventListener('click', toggleZoom);
+    document.getElementById('close-viewer').addEventListener('click', () => viewer.close());
+    viewer.addEventListener('click', event => {
+      if (event.target === viewer || event.target === canvas) viewer.close();
+    });
+    window.addEventListener('resize', () => { if (viewer.open) fit(); });
+  }
+</script>
   </body>
 </html>

@@ -116,7 +116,6 @@ li::marker { color: #6180a0 }
 .portrait img, .photo img, .bays img, .wiring .copy img { border-radius: 5px }
 #about .skills strong { font-size: 1.06rem; color: var(--blue); margin-bottom: .25rem }
 
-/* Size the drawings independently of the photographs. */
 .bays { display: grid; grid-template-columns: 615fr 324fr 531fr; align-items: start; gap: clamp(10px, 1.15vw, 26px) }
 .intro { grid-template-columns: 47fr 53fr }
 .bays { max-width: 1050px; margin-inline: auto }
@@ -144,7 +143,6 @@ li::marker { color: #6180a0 }
 #nasa .section-heading { margin-bottom: 1rem }
 @media (min-width: 901px) {
   #nasa .story { grid-template-columns: 3fr 2fr; gap: 3vw }
-  #nasa .photo { grid-template-columns: 3fr 2fr }
   #nasa .reverse { grid-template-columns: 2fr 3fr }
   #nasa .copy { max-width: 80ch }
 }
@@ -160,7 +158,7 @@ li::marker { color: #6180a0 }
 .propulsion img { height: min(32vw, 490px) }
 .propulsion figure { align-self: start }
 
-/* Expand the original visual in place. The link still works without JavaScript. */
+/* Figure links still open the original images without JavaScript. */
 body:has(dialog[open]) { overflow: hidden }
 dialog { padding: 0; border: 0; color: var(--ink); width: 96vw; max-width: none; height: 94vh; height: 94dvh; max-height: none; border-radius: 8px }
 dialog::backdrop { background: rgb(10 26 44 / .8) }

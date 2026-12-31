@@ -45,6 +45,8 @@ h1 { font-size: clamp(2.7rem, 5vw, 4.7rem); line-height: 1.08; letter-spacing: -
 footer, .contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.4rem }
 footer { justify-content: space-between; padding-block: 1.6rem; font-size: .95rem }
 .contact-links { color: var(--blue); font-weight: 620; font-size: .95rem }
+.contact-links a + a { position: relative }
+.contact-links a + a::before { content: "·" / ""; position: absolute; left: -.7rem; transform: translateX(-50%); color: var(--muted); pointer-events: none }
 #about .contact-links:has(a) { margin-top: .8rem }
 .contact-links a, .about-details a { text-underline-offset: .2em; text-decoration-color: #91a9be }
 .about-details a { color: var(--blue) }
@@ -54,7 +56,7 @@ h2, h3, strong { color: var(--ink) }
 h2, h3 { line-height: 1.2; text-wrap: balance; letter-spacing: -.028em }
 h2 { font-size: clamp(1.9rem, 2.8vw, 2.6rem); font-weight: 720 }
 h3 { font-size: 1.48rem; font-weight: 680; margin-bottom: .68rem }
-.meta, .note, figcaption { font-size: .93rem; color: var(--muted); line-height: 1.5 }
+.meta, .note { font-size: .93rem; color: var(--muted); line-height: 1.5 }
 .meta { margin-top: .6rem; text-wrap: balance }
 .note { font-style: italic; margin-top: 1.3rem }
 p + p { margin-top: 1rem }
@@ -101,7 +103,7 @@ p + p { margin-top: 1rem }
 figure { min-width: 0; margin-inline: auto; width: 100% }
 figure a { display: block; cursor: zoom-in; width: 100%; max-width: 100%; margin-inline: auto }
 figure img { display: block; max-width: 100%; width: 100%; height: auto; margin: auto; object-fit: contain }
-figcaption { margin-top: .7rem; text-align: center; font-size: .88rem }
+figcaption { margin-top: .7rem; color: var(--muted); font-size: .88rem; line-height: 1.5; text-align: center; text-wrap: balance }
 .copy figure { margin-top: 1.6rem }
 .about-split { grid-template-columns: minmax(0, 1fr) minmax(230px, 23%) }
 #about .copy { max-width: none }
@@ -126,6 +128,9 @@ li::marker { color: #6180a0 }
 .wiring { grid-template-columns: minmax(0, 38fr) minmax(0, 62fr) }
 .wiring .visual { max-width: 1220px }
 .wiring .copy figure { max-width: 670px }
+@media (min-width: 901px) {
+  .wiring { align-items: end }
+}
 .recovery .visual { max-width: 800px }
 .recovery .visual > figure { max-width: clamp(315px, 23vw, 450px) }
 .tests { margin-top: 1.25rem; gap: 1rem; align-items: start }
@@ -153,6 +158,7 @@ li::marker { color: #6180a0 }
 .stages { display: grid; gap: 1.25rem }
 #new-glenn .propulsion { grid-template-columns: 1.3fr 1fr 1fr; margin-top: 2rem }
 .propulsion img { height: min(32vw, 490px) }
+.propulsion figure { align-self: start }
 
 /* Expand the original visual in place. The link still works without JavaScript. */
 body:has(dialog[open]) { overflow: hidden }
@@ -222,7 +228,6 @@ dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) }
   .story + .story, .history { margin-top: 2.5rem }
   #links { grid-template-columns: 1fr 1fr }
   .bays { gap: 8px }
-  .bays::after { content: 'LUNA, Cassie, and Cassiopeia avionics bays, from left to right.'; grid-column: 1/-1; text-align: center; color: var(--muted); font-size: .9rem }
   .vehicle { grid-template-columns: 1fr; gap: 1.25rem }
   .vehicle > figure { max-width: 265px }
   .toolbar { gap: .5rem; padding: .5rem; font-size: .85rem }

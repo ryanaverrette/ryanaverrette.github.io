@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="description" content="Ryan Verrette’s engineering portfolio. Mechanical design, structural analysis, and flight hardware for rockets, spacecraft, and robotic systems.">
     <title>Ryan Verrette | Engineering Portfolio</title>
-    <link rel="stylesheet" href="styles.css?v=2bcb0f5d0a">
+    <link rel="stylesheet" href="styles.css?v=20261230">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to portfolio</a>
     <header class="hero">
       <div class="hero-inner">
         <h1>Ryan Verrette</h1>
-        <p>Engineering Portfolio</p>
+        <p>Aerospace Engineering <span>·</span> Mechanical Design &amp; Structural Analysis</p>
       </div>
     </header>
     <nav class="navigation" aria-label="Portfolio sections">
@@ -20,13 +20,13 @@
       <div id="links">
         <a href="#about">About Me</a>
         <a href="#avionics">Spaceshot Avionics</a>
-        <a href="#ground-station">Ground Station</a>
         <a href="#rocket-lab">Rocket Lab</a>
         <a href="#nasa">NASA Goddard</a>
+        <a href="#shells">Cylindrical Shell Buckling Analysis</a>
+        <a href="#ground-station">Portable Ground Station</a>
         <a href="#lassi">LASSI</a>
         <a href="#bretl">Bretl Research</a>
-        <a href="#shells">Shell Buckling</a>
-        <a href="#new-glenn">New Glenn</a>
+        <a href="#new-glenn">New Glenn CAD</a>
       </div>
     </nav>
     <main id="main">
@@ -36,7 +36,13 @@
         </header>
         <div class="split about-split">
           <div class="copy">
-            <p>I am an aerospace engineering student at the University of Illinois Urbana-Champaign with a strong interest in mechanical design, structural analysis, and the development of flight hardware for launch vehicles and spacecraft.</p>
+            <p>I am an aerospace engineering student at the University of Illinois Urbana-Champaign with experience in mechanical design and structural analysis. I’ve worked on flight hardware for launch vehicles, from design and manufacturing through integration and testing.</p>
+            <div class="contact-links">
+              <!-- Replace each placeholder and uncomment its link to show it here and in the footer. -->
+              <!-- <a href="RESUME_PDF_PATH_OR_URL">Resume</a> -->
+              <!-- <a href="LINKEDIN_PROFILE_URL">LinkedIn</a> -->
+              <!-- <a href="mailto:PUBLIC_EMAIL_ADDRESS">Email</a> -->
+            </div>
             <div class="about-details">
               <div>
                 <h3>Education</h3>
@@ -49,13 +55,13 @@
                 <h3>Engineering Experience</h3>
                 <ul>
                   <li>Incoming Avionics Mechanical Engineering Intern — Impulse Space</li>
-                  <li>Avionics Mechanical Engineering Intern — Rocket Lab</li>
-                  <li>Mechatronics Intern — NASA Goddard</li>
-                  <li>Former Avionics Structures Team Lead — Illinois Space Society</li>
+                  <li><a href="#rocket-lab">Avionics Mechanical Engineering Intern — Rocket Lab</a></li>
+                  <li><a href="#nasa">Mechatronics Intern — NASA Goddard</a></li>
+                  <li><a href="#avionics">Former Avionics Structures Team Lead — Illinois Space Society</a></li>
                 </ul>
               </div>
             </div>
-            <p class="skills"><strong>Technical interests</strong> Mechanical design, structural analysis, mechanics of materials, spacecraft structures, and hardware testing.</p>
+            <p class="skills"><strong>Technical interests</strong> Mechanical design & analysis, mechanics of materials, spacecraft structures, and hardware testing.</p>
           </div>
           <div class="media portrait">
             <figure class="">
@@ -66,21 +72,21 @@
       </section>
       <section class="project" id="avionics" aria-labelledby="avionics-title">
         <header class="section-heading">
-          <h2 id="avionics-title">Avionics Bays for Two-Stage High-Power Rockets</h2>
-          <p class="meta">Illinois Space Society -- Spaceshot Rocketry Project · Team Lead, Fall 2025–Summer 2026 · Member, Fall 2024–Summer 2025</p>
+          <h2 id="avionics-title">Avionics Bays for Two‑Stage High‑Power Rockets</h2>
+          <p class="meta">Illinois Space Society — Spaceshot Rocketry Project · Team Lead, Fall 2025–Summer 2026 · Member, Fall 2024–Summer 2025</p>
         </header>
+        <div class="highlights" aria-label="Cassie results" role="group">
+          <div><strong>50%</strong>Mass reduction</div>
+          <div><strong>45%</strong>Length reduction</div>
+          <div><strong>30,994 ft</strong>Cassie apogee</div>
+          <div><strong>Mach 2.6</strong>Cassie maximum speed</div>
+          <p>Reductions compare Cassie’s avionics bay with our earlier designs.</p>
+        </div>
         <div class="story intro">
           <div class="copy">
             <p>The avionics bays are the mechanical housings for the electronics that fly on our rockets. They protect the electronics from launch loads and carry the wiring that connects the altimeters to the recovery charges.</p>
-            <p>As the Avionics Structures Subteam Lead, I led a team of 15 through the research, design, fabrication, assembly, and testing of seven avionics bays across four launches on tight schedules. I oversaw all bay design and architecture decisions, designed the bays in Siemens NX, and coordinated mechanical assembly and electrical wiring & harnessing.</p>
-            <p>Our four launches were:</p>
-            <ul>
-              <li><strong>LUNA 1 (Fall 2025):</strong> Our two-stage rocket reached 13,500 ft on a launch designed to introduce new members to the program.</li>
-              <li><strong>LUNA 2 (Spring 2026):</strong> We reflew LUNA 1 in its two-stage configuration to test new avionics. The flight ended in a catastrophic failure (CATO).</li>
-              <li><strong>Cassie (Spring 2026):</strong> This single-stage rocket reached 30,994 ft and Mach 2.6. It flew with our most compact avionics bay and experienced the highest dynamic loads in our program’s history.</li>
-              <li><strong>Cassiopeia (Summer 2026):</strong> We aimed to break UIUC’s altitude record with a two-stage flight to 125,000 ft. Programming errors caused a CATO.</li>
-            </ul>
-            <p>Before becoming a lead, I was a general member and contributed to Spaceshot’s highest launch, Aether II, which reached 75,000 ft in summer 2025.</p>
+            <p>As the Avionics Structures Subteam Lead, I led a team of 15 through the research, design, fabrication, assembly, and testing of seven avionics bays across four launches on tight schedules. I oversaw all bay design and architecture decisions, designed the bays in Siemens NX, and coordinated mechanical assembly and electrical wiring and harnessing.</p>
+            <p>We had to fit the electronics, wiring, and recovery hardware into a shorter, lighter bay while still carrying the loads from launch and parachute deployment.</p>
           </div>
           <div class="visual">
             <div class="bays">
@@ -112,7 +118,7 @@
             </figure>
           </div>
         </div>
-        <div class="story reverse structure">
+        <div class="story structure">
           <div class="copy">
             <h3>How the Bay Carries Load</h3>
             <ul>
@@ -128,7 +134,7 @@
             </figure>
           </div>
         </div>
-        <div class="story">
+        <div class="story reverse">
           <div class="copy">
             <h3>Making Room for the Electronics</h3>
             <p>On <strong>LUNA 1</strong>, I pushed for mounting the batteries on the backs of the altimeter mounts to eliminate the need for a dedicated battery stack. We still had to leave room to route wires around the RunCam boards, outward- and downward-facing cameras, whip antennas, and M12 connectors.</p>
@@ -143,12 +149,8 @@
         <div class="story comparison">
           <div class="copy">
             <h3>A Shorter, Lighter Bay</h3>
-            <p>I brought the bay length down from 19 inches on Aether II, the previous year’s high-altitude rocket, to 10.5 inches on Cassie. All of Cassie’s recovery charges deployed nominally during flight, and the bay came down without any damage to the electronics.</p>
+            <p>I brought the bay length down from <strong>19 inches on Aether II</strong>, the previous year’s high-altitude rocket, to <strong>10.5 inches on Cassie</strong>.</p>
             <p>In summer 2026, we flew the same bay again on Cassiopeia’s sustainer. For the booster, we kept the three-rod architecture, capped both ends of the bay, and fit it entirely inside the coupler so the barometers could get accurate pressure readings during and after interstage separation.</p>
-            <div class="outcome">
-              <strong>50% lighter and 45% shorter</strong>
-              <span>Cassie’s avionics bay compared with our earlier designs.</span>
-            </div>
             <figure class="">
               <a href="assets/avionics-vehicle-diagrams.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Avionics bay locations in the rocket"><img src="assets/avionics-vehicle-diagrams.webp" alt="Avionics bay locations in the rocket" width="831" height="354" loading="lazy" decoding="async"></a>
               <figcaption>Avionics bay locations in the sustainer and booster.</figcaption>
@@ -179,9 +181,9 @@
         </div>
         <div class="story reverse recovery">
           <div class="copy">
-            <h3>Recovery Integration and Testing</h3>
+            <h3>Structural Analysis, Recovery Integration, and Testing</h3>
             <p>I led the effort to move the recovery charges into the aft end of the bay. This shortened both the avionics bay and the rocket, giving the recovery team more room to pack parachutes in the lower airframe. We housed each charge in an aluminum tube, epoxied an end disk and a waterjet-cut flange to the tube, and fastened the three-part assembly to the bay.</p>
-            <p>To validate our designs, I led the static structural finite element analysis (FEA) of the retention L-brackets and several load-bearing bulkheads. Our two primary load cases were acceleration during flight and the shock load on the rear eye bolt when the charges deployed.</p>
+            <p>I led the static structural finite element analysis (FEA) of the retention L-brackets and several load-bearing bulkheads. Our two primary load cases were acceleration during flight and the shock load on the rear eye bolt when the charges deployed.</p>
             <p>Before each launch, we assembled the full stack for ejection testing to verify that all avionics systems worked together with the recovery system and rocket structure. We simulated flight events so the avionics would command the charges to fire, verifying the wiring and deployment sequence.</p>
           </div>
           <div class="visual">
@@ -198,37 +200,40 @@
             </div>
           </div>
         </div>
-      </section>
-      <section class="project" id="ground-station" aria-labelledby="ground-station-title">
-        <header class="section-heading">
-          <h2 id="ground-station-title">Portable Ground Station</h2>
-        </header>
-        <div class="story photo">
-          <div class="copy">
-            <p><strong class="topic-label">The Problem:</strong> Setting up our ground station software across multiple devices took time at each launch and made it difficult to monitor everything at once.</p>
-            <h3 class="topic-label">Solution and Design</h3>
-            <ul>
-              <li>I designed a portable ground station that brought the entire setup into one case.</li>
-              <li>It housed a mini-PC, a power distribution unit (PDU), an internet router, a battery, two monitors, and a keyboard.</li>
-              <li>Inside the case, I mounted laser-cut acrylic panels to 20 × 20 mm extrusions and designed custom 3D-printed enclosures to hold the components in place.</li>
-            </ul>
-            <p><strong class="topic-label">Impact:</strong> We took the ground station to two launches, and it worked successfully at both.</p>
-          </div>
-          <div class="visual">
-            <figure class="">
-              <a href="assets/ground-station.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Assembled portable ground station and internal component layout"><img src="assets/ground-station.webp" alt="Assembled portable ground station and internal component layout" width="1023" height="1215" loading="lazy" decoding="async"></a>
-            </figure>
-          </div>
+        <div class="history">
+          <h3>Flight History and Performance</h3>
+          <p>Before becoming a lead, I was a general member and contributed to Spaceshot’s highest launch, Aether II, which reached 75,000 ft in summer 2025.</p>
+          <dl>
+            <div>
+              <dt>LUNA 1 (Fall 2025)</dt>
+              <dd>Our two-stage rocket reached 13,500 ft on a launch designed to introduce new members to the program.</dd>
+            </div>
+            <div>
+              <dt>LUNA 2 (Spring 2026)</dt>
+              <dd>We reflew LUNA 1 in its two-stage configuration to test new avionics. The flight ended in a catastrophic failure (CATO).</dd>
+            </div>
+            <div>
+              <dt>Cassie (Spring 2026)</dt>
+              <dd>This single-stage rocket reached 30,994 ft and Mach 2.6. It flew with our most compact avionics bay. All of Cassie’s recovery charges deployed nominally during flight, and the bay came down without any damage to the electronics.</dd>
+            </div>
+            <div>
+              <dt>Cassiopeia (Summer 2026)</dt>
+              <dd>We aimed to break UIUC’s altitude record with a two-stage flight to 125,000 ft. A flight software error caused the booster parachutes to deploy prematurely at Mach 3.1, subjecting the avionics bay to severe dynamic loading. The bay survived the deployment shock and subsequent ground impact at approximately Mach 0.5. Post-flight inspection revealed deformation consistent with our preflight structural analysis, although the static model could not establish the remaining margin under the transient loading event.</dd>
+            </div>
+          </dl>
         </div>
+        <p class="skills"><strong>Technical Skills</strong> Siemens NX · Structural FEA · CNC machining · 3D printing · Wiring and harnessing · Integration and testing</p>
       </section>
       <section class="project" id="rocket-lab" aria-labelledby="rocket-lab-title">
         <header class="section-heading">
           <h2 id="rocket-lab-title">Rocket Lab</h2>
-          <p class="meta">Avionics Mechanical Engineering Intern · Long Beach, CA</p>
+          <p class="meta">Avionics Mechanical Engineering Intern · Summer&nbsp;2026 · Long&nbsp;Beach,&nbsp;CA</p>
         </header>
         <div class="story reverse photo">
           <div class="copy">
+            <h3 class="topic-label">Mechanical Design and Avionics Packaging</h3>
             <p>At Rocket Lab, I designed avionics enclosures, test fixtures, and secondary structures for the Neutron launch vehicle. I used Siemens NX for mechanical packaging and applied geometric dimensioning and tolerancing (GD&amp;T) to the designs.</p>
+            <h3 class="topic-label">Analysis and Qualification Testing</h3>
             <p>I ran static structural, modal, and thermal analyses in Ansys Mechanical to evaluate how the hardware would respond to loads, vibration, and temperature changes. I also supported qualification testing of flight-critical avionics.</p>
             <p class="note">Images of technical work are omitted for proprietary reasons.</p>
           </div>
@@ -238,16 +243,22 @@
             </figure>
           </div>
         </div>
+        <p class="skills"><strong>Technical Skills</strong> Siemens NX · GD&amp;T · Ansys Mechanical · Structural, modal, and thermal analysis · Qualification testing</p>
       </section>
       <section class="project" id="nasa" aria-labelledby="nasa-title">
         <div class="story photo">
           <div class="copy">
             <header class="section-heading">
               <h2 id="nasa-title">NASA Goddard Space Flight Center</h2>
-              <p class="meta">Mechatronics Intern · Greenbelt, MD</p>
+              <p class="meta">Mechatronics Intern · Summer&nbsp;2025 · Greenbelt,&nbsp;MD</p>
             </header>
-            <p>At Goddard’s Mechatronics Branch, I worked on a modular rover testbed for future surveying missions. Several parts had broken during operation, and there was little analysis to show how much load the mounting plates and differential linkage could carry.</p>
+            <p>At Goddard’s Mechatronics Branch, I worked on a modular rover testbed for future surveying missions.</p>
             <p>I redesigned the load-bearing hardware and updated the rover’s electrical system to address sensor delays, slow actuators, and a limited operating voltage range.</p>
+            <div class="highlights">
+              <div><strong>30%</strong>Mass reduction</div>
+              <div><strong>80%</strong>Improvement in margin of safety</div>
+              <p>Results for selected redesigned rover components.</p>
+            </div>
           </div>
           <div class="visual">
             <figure class="">
@@ -258,17 +269,13 @@
         <div class="story reverse detail">
           <div class="copy">
             <h3>Mechanical Responsibilities</h3>
-            <p><strong class="topic-label">The Problem:</strong> Some components had failed, and few hand calculations or simulations were available to verify the remaining hardware’s load capacity.</p>
+            <p><strong class="topic-label">The Problem:</strong> Several parts had broken during operation, and few hand calculations or simulations were available to show how much load the mounting plates and differential linkage could carry.</p>
             <h4 class="topic-label">Improvements</h4>
             <ul>
               <li>In SolidWorks, I redesigned the load-bearing aluminum rocker arm mounts, differential linkage connections, and 3D-printed actuator mounts.</li>
               <li>I traced the load paths with hand calculations and checked the redesigned parts with several static structural finite element analyses (FEA) in SolidWorks.</li>
               <li>I prepared engineering drawings with geometric dimensioning and tolerancing (GD&amp;T) and worked with technicians to machine the aluminum parts.</li>
             </ul>
-            <div class="outcome">
-              <strong>30% lower mass · 80% higher margin of safety</strong>
-              <span>Results for selected redesigned rover components.</span>
-            </div>
             <p><strong class="topic-label">Skills Used:</strong> I combined load path analysis and SolidWorks FEA with design for manufacturing and assembly (DFM/DFA).</p>
           </div>
           <div class="visual">
@@ -296,9 +303,62 @@
           </div>
         </div>
       </section>
+      <section class="project" id="shells" aria-labelledby="shells-title">
+        <header class="section-heading">
+          <h2 id="shells-title">Cylindrical Shell Buckling Analysis</h2>
+          <p class="meta">AE 498 · Space Structures · Fall 2026</p>
+        </header>
+        <div class="story">
+          <div class="copy">
+            <p><strong class="topic-label">Objective:</strong> I studied how small geometric imperfections affect the axial load a thin-walled cylindrical shell can carry before buckling. I focused on launch vehicle propellant tanks and downcomers, the pipes that carry propellant to the engines.</p>
+            <h3 class="topic-label">Analysis</h3>
+            <ul>
+              <li>I modeled the cylinders with shell elements in Abaqus and ran linear eigenvalue buckling analyses.</li>
+              <li>I refined the mesh to check convergence and varied the boundary conditions to see how the end constraints affected the predicted buckling load.</li>
+              <li>I compared the ideal shell predictions with analytical solutions, then introduced geometric imperfections to see how the buckling load and first mode shape changed.</li>
+            </ul>
+            <div class="outcome">
+              <p>For the ideal tank, my predicted buckling load was within <strong>0.2%</strong> of the analytical solution.</p>
+              <p>Introducing geometric imperfections reduced the predicted axial buckling load by <strong>72.4%</strong>, from <strong>12.19 MN</strong> to <strong>3.37 MN</strong>.</p>
+            </div>
+          </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/shell-perfect.webp" target="_blank" rel="noopener" aria-label="Enlarge image — First buckling mode of a geometrically perfect shell"><img src="assets/shell-perfect.webp" alt="First buckling mode of a geometrically perfect shell" width="777" height="531" loading="lazy" decoding="async"></a>
+            </figure>
+            <figure class="">
+              <a href="assets/shell-imperfect.webp" target="_blank" rel="noopener" aria-label="Enlarge image — First buckling mode of a geometrically imperfect shell"><img src="assets/shell-imperfect.webp" alt="First buckling mode of a geometrically imperfect shell" width="777" height="540" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+        <p class="skills"><strong>Technical Skills</strong> Abaqus · Shell modeling · Eigenvalue buckling analysis · Mesh convergence</p>
+      </section>
+      <section class="project" id="ground-station" aria-labelledby="ground-station-title">
+        <header class="section-heading">
+          <h2 id="ground-station-title">Portable Ground Station</h2>
+        </header>
+        <div class="story photo">
+          <div class="copy">
+            <p><strong class="topic-label">The Problem:</strong> Setting up our ground station software across multiple devices took time at each launch and made it difficult to monitor everything at once.</p>
+            <h3 class="topic-label">Solution and Design</h3>
+            <ul>
+              <li>I designed a portable ground station that brought the entire setup into one case.</li>
+              <li>It housed a mini-PC, a power distribution unit (PDU), an internet router, a battery, two monitors, and a keyboard.</li>
+              <li>Inside the case, I mounted laser-cut acrylic panels to 20 × 20 mm extrusions and designed custom 3D-printed enclosures to hold the components in place.</li>
+            </ul>
+            <p><strong class="topic-label">Impact:</strong> We took the ground station to two launches, and it worked successfully at both.</p>
+          </div>
+          <div class="visual">
+            <figure class="">
+              <a href="assets/ground-station.webp" target="_blank" rel="noopener" aria-label="Enlarge image — Assembled portable ground station and internal component layout"><img src="assets/ground-station.webp" alt="Assembled portable ground station and internal component layout" width="1023" height="1215" loading="lazy" decoding="async"></a>
+            </figure>
+          </div>
+        </div>
+        <p class="skills"><strong>Technical Skills</strong> Mechanical packaging · Laser-cut panels · 3D-printed enclosures · Hardware integration</p>
+      </section>
       <section class="project" id="lassi" aria-labelledby="lassi-title">
         <header class="section-heading">
-          <h2 id="lassi-title">Laboratory for Advanced Space Systems at Illinois</h2>
+          <h2 id="lassi-title">Laboratory for Advanced Space Systems at Illinois (LASSI)</h2>
         </header>
         <div class="story reverse wide-art">
           <div class="copy">
@@ -318,6 +378,7 @@
             </figure>
           </div>
         </div>
+        <p class="skills"><strong>Technical Skills</strong> Siemens NX · Spacecraft layout · Component selection · Mass budgeting · Structural requirements</p>
       </section>
       <section class="project" id="bretl" aria-labelledby="bretl-title">
         <header class="section-heading">
@@ -343,40 +404,11 @@
             </figure>
           </div>
         </div>
-      </section>
-      <section class="project" id="shells" aria-labelledby="shells-title">
-        <header class="section-heading">
-          <h2 id="shells-title">Cylindrical Shell Buckling Analysis</h2>
-          <p class="meta">AE 498 · Space Structures · Fall 2026</p>
-        </header>
-        <div class="story">
-          <div class="copy">
-            <p><strong class="topic-label">Objective:</strong> I studied how small geometric imperfections affect the axial load a thin-walled cylindrical shell can carry before buckling. I focused on launch vehicle propellant tanks and downcomers, the pipes that carry propellant to the engines.</p>
-            <h3 class="topic-label">Analysis</h3>
-            <ul>
-              <li>I modeled the cylinders with shell elements in Abaqus and ran linear eigenvalue buckling analyses.</li>
-              <li>I refined the mesh to check convergence and varied the boundary conditions to see how the end constraints affected the predicted buckling load.</li>
-              <li>I compared the ideal shell predictions with analytical solutions, then introduced geometric imperfections to see how the buckling load and first mode shape changed.</li>
-            </ul>
-            <h3 class="topic-label">Results</h3>
-            <ul>
-              <li>For the ideal tank, my predicted buckling load was within 0.2% of the analytical solution.</li>
-              <li>Introducing geometric imperfections reduced the predicted axial buckling load from 12.19 MN to 3.37 MN, a 72.4% reduction.</li>
-            </ul>
-          </div>
-          <div class="visual">
-            <figure class="">
-              <a href="assets/shell-perfect.webp" target="_blank" rel="noopener" aria-label="Enlarge image — First buckling mode of a geometrically perfect shell"><img src="assets/shell-perfect.webp" alt="First buckling mode of a geometrically perfect shell" width="777" height="531" loading="lazy" decoding="async"></a>
-            </figure>
-            <figure class="">
-              <a href="assets/shell-imperfect.webp" target="_blank" rel="noopener" aria-label="Enlarge image — First buckling mode of a geometrically imperfect shell"><img src="assets/shell-imperfect.webp" alt="First buckling mode of a geometrically imperfect shell" width="777" height="540" loading="lazy" decoding="async"></a>
-            </figure>
-          </div>
-        </div>
+        <p class="skills"><strong>Technical Skills</strong> Mechanical design · CAD · Flight mechanics · Wing prototyping</p>
       </section>
       <section class="project" id="new-glenn" aria-labelledby="new-glenn-title">
         <header class="section-heading">
-          <h2 id="new-glenn-title">Blue Origin’s New Glenn CAD Project</h2>
+          <h2 id="new-glenn-title">New Glenn CAD Project</h2>
         </header>
         <p><strong class="topic-label">Overview:</strong> I built a 1:1 scale model of Blue Origin’s New Glenn rocket in Siemens NX. I modeled the individual parts and assembled both stages, the landing gear, and the payload into a full vehicle.</p>
         <div class="vehicle">
@@ -409,8 +441,13 @@
             <figcaption>Individual engine model.</figcaption>
           </figure>
         </div>
+        <p class="skills"><strong>Technical Skills</strong> Siemens NX · Part modeling · Assembly modeling</p>
       </section>
     </main>
+    <footer>
+      <strong>Ryan Verrette</strong>
+      <div class="contact-links"></div>
+    </footer>
     <dialog id="viewer" aria-label="Enlarged image">
       <div class="toolbar">
         <button type="button" id="zoom">Zoom in</button>
@@ -441,6 +478,33 @@
   });
   nav.addEventListener('focusout', event => {
     if (event.relatedTarget && !nav.contains(event.relatedTarget)) collapse();
+  });
+
+  const sectionLinks = [...links.querySelectorAll('a')];
+  const sections = sectionLinks.map(link => document.querySelector(link.hash));
+  let current;
+  function markSection() {
+    const bar = menu.offsetHeight || nav.offsetHeight;
+    const threshold = bar + (window.innerHeight - bar) * 0.2;
+    let index = 0;
+    while (index + 1 < sections.length && sections[index + 1].getBoundingClientRect().top <= threshold) {
+      index++;
+    }
+    const active = sectionLinks[index];
+    if (active === current) return;
+    current?.removeAttribute('aria-current');
+    active.setAttribute('aria-current', 'location');
+    menu.textContent = active.textContent;
+    menu.setAttribute('aria-label', 'Portfolio sections: ' + active.textContent);
+    current = active;
+  }
+  window.addEventListener('scroll', markSection, { passive: true });
+  window.addEventListener('resize', markSection);
+  markSection();
+
+  const footerLinks = document.querySelector('footer .contact-links');
+  document.querySelectorAll('#about .contact-links a').forEach(link => {
+    footerLinks.append(link.cloneNode(true));
   });
 
   const viewer = document.getElementById('viewer');
